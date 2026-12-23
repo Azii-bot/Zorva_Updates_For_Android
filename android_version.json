@@ -1,7 +1,6 @@
 {
-  "version": "0.0.5",
-  "url": "https://raw.githubusercontent.com/Azii-bot/Zorva_Updates_For_Android/main/Zorva-v0_0_5.apk",
-  "sha256": "765e58c54714ec00d7475c62ebecfe6c52e20804fe32000243e3e0585b3af31c",
-  "notes": "Fixed the old blue screen shown when opening the app.",
+  "version": "0.0.6",
+  "url": "https://raw.githubusercontent.com/Azii-bot/Zorva_Updates_For_Android/main/Zorva-v0_0_6.apk",
+  "sha256": "5093b5ef0c63f173a12629032e08df23a0fd58c60c4ae9504bfbfaf6b80e0140",
   "mandatory": false
 }
