@@ -1,7 +1,7 @@
 {
   "version": "0.0.4",
-  "url": "https://github.com/Azii-bot/Zorva_Updates_For_Android/releases/download/android-v0.0.4/Zorva-v0_0_4.apk",
-  "sha256": "9baeb8e95ccf77a17cb233647b27069300676a23dd5e0fa00f5a601219d52206",
-  "notes": "",
+  "url": "https://raw.githubusercontent.com/Azii-bot/Zorva_Updates_For_Android/main/Zorva-v0_0_4.apk",
+  "sha256": "96fabda9959bf419b54fe863685c2b69bd88924d01e2fc514ef7ed98a1f146fe",
+  "notes": "Version 0.0.4",
   "mandatory": false
 }
