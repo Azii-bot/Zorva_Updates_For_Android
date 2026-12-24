@@ -1,7 +1,7 @@
 {
-  "version": "0.1.4",
-  "minApk": "0.0.8",
-  "file": "web-0.1.4.json",
-  "sha256": "53494d3da0f47a7b3ce9ef441a666955075e653cbf654c9478b896ac22bc2006",
-  "sig": ""
+  "version": "0.1.5",
+  "minApk": "0.1.4",
+  "file": "web-0.1.5.json",
+  "sha256": "8f330179b21095d9051d02eba4c61dee18253f97aafb4f6e214e91ab9a9da58f",
+  "sig": "T7CYdl9rnT9rOHcf17sMPmHZG9TfiGpLd4MyCjf3nFVHcDgwizREsDemU3sWI9oCB0ZOwYZc933+vgb3B4dYq3lbwBADaKh6/fYKzUWCms1Hz4k0uQ2zish/TlseXf08krGhrSaCXdZvVEilJ6lM9S+6skqgruSyMx9/7zgf/clRKAHFbMSVI/Q3rX+gm+s9zRofVDz7rcAbXhe8pjPshiqK6bP7IzZIfAuVxxlU9F0NtmFKox2BUbsEtIGZPuskz0E5n4as8onNv9eDwAvXc9oD6TIdBCO+7OWeOaJ8To39mHFB0KMPRPv/+Of54nGFIIoYz6+3De2DF1wmP/esgg=="
 }
