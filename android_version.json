@@ -1,7 +1,7 @@
 {
-  "version": "0.1.7",
-  "url": "https://raw.githubusercontent.com/Azii-bot/Zorva_Updates_For_Android/main/Zorva-v0.1.7.apk",
-  "sha256": "1dd00a96880efc9f7ae496012b3b720c299d77edae1d5f25a18a6a24ac4b2e62",
-  "notes": "Move and Rename now work for folders; Move menu like the PC",
+  "version": "0.1.9",
+  "url": "https://raw.githubusercontent.com/Azii-bot/Zorva_Updates_For_Android/main/Zorva-v0.1.9.apk",
+  "sha256": "b8e25196ef8e70b3fc487b6281e104a453e5e44321379243bfc5e180f9e8f492",
+  "notes": "New Move window; dimmed Rename and Move for synced folders; new button and card shapes",
   "mandatory": false
 }

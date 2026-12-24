@@ -1,7 +1,8 @@
 {
-  "version": "0.1.7",
-  "minApk": "0.1.4",
-  "file": "web-0.1.7.json",
-  "sha256": "0a06e8eb1098b9b0f3bd6641c0dbb51fb61dc4f19fb072a9cedfb47c3a99b604",
-  "sig": "p7leGnUZWo41QnYsTgDyQcOo3P1p0/JO7Tueh+hjZqXJNsc1kRwOIc4iX4p1mpowo5rePqOWRpFS6R6BOjNJMV7W5Adc1UHzFsCwwF+f0N/x1FeVUfa1tD7BZUAcupfxr7UkuUymMKC1FKoPYWdo0sGRWR20CxIndYDfWAR5AOGEzKedEXC0ZFzYX/laVhYlMrr9gwtCqiYIEHnMsx7CxdH167SG/nDIqgqdApOMDu/MEho4GHW7jAQvJ7LiHpfATNL5ExaoCboPa+QCR0Gmc+W6uPeQ7dsE46oRhSUgIV6NRcKEFTWDesLY56/8hdbu1rxWOMz0lsTM1Bj/ZPb20A=="
+  "version": "0.1.9",
+  "minApk": "0.1.7",
+  "file": "web-0.1.9.json",
+  "sha256": "3b2ffd3ce3bdf286294cf5ade76f586c5b9c9d6204b02a768612c8061f6dc6d3",
+  "sig": "f1byx4nydLv6VdgVklnX/F/RVVPaPxH5pSnb/k7Twb1SZsMEJSKq6F8wBx8lhn+fFD0ThdqSfzBFdZ4Rto9esdK3wC01DbhKny+tLqoG7euj+Oc5gRKZr8/HuU0Xeep9tepUgnJKl1H+PbeLsyTDhJmOs7grbP0Zh+2+YTN9YGqTCwuMw54hQeXoW0JKtOjD6yU1rNeQFlspEOvyNIyIEN75J36hInwYBFFDg4NUQi6MQLqeUHYI4RM3eELquQZrfv8dLTn7LTjaE8UFUYHknHWncmqB/2CwHAjwsfKWPkTtTaEVPuyzHDic4l7NxKVdhG66mBMmVp2uf9QIb41Zpg==",
+  "notes": "New Move window; dimmed Rename and Move for synced folders; new button and card shapes"
 }
