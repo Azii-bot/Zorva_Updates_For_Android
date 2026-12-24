@@ -1,6 +1,6 @@
 {
   "version": "0.1.7",
-  "url": "https://github.com/Azii-bot/Zorva_Updates_For_Android/releases/download/android-v0.1.7/Zorva-v0.1.7.apk",
+  "url": "https://raw.githubusercontent.com/Azii-bot/Zorva_Updates_For_Android/main/Zorva-v0.1.7.apk",
   "sha256": "1dd00a96880efc9f7ae496012b3b720c299d77edae1d5f25a18a6a24ac4b2e62",
   "notes": "Move and Rename now work for folders; Move menu like the PC",
   "mandatory": false
