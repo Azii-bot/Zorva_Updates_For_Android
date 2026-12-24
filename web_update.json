@@ -1,7 +1,7 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "minApk": "0.0.8",
-  "file": "web-0.1.0.json",
-  "sha256": "3a3b083d12e0d4f67e15e1d6bbcedac4249fe1f88e98e131479ee5deb64e1de8",
-  "sig": "DXV6M7HR85nDPwUlt0/X/kqG2Ni8sDW6CfreWrOr2sDLjMD3mUkBkM1IYeAlFZKRg4/h6p+HVPsdLtPzM8TP83VPJ/6tpGavYlHH655zfpVGTK+jlqbeeey3mfDEava/jSkzJ1LbH+vKd/b91lLWD8Qresbam+L62kh5/47gEcQmXjql8iMOtTpExsIE+FmVJgju85QnZ4X2oBl4ZqJo1jRgZ37xxg09oFv760VeNaaA3omI2kTlVpyOYXJJjczW4fvordSvZgNiPCn3Gy5CRkP3W2IxPRPgyRsPVastqTMhhYd77RV/f4+zIaBcD8btXWlnNDXzpGAv50SNa4q2Yw=="
+  "file": "web-0.1.1.json",
+  "sha256": "67a3b357012cd332773eb63b4b97ce16c3fe6327c37df4d871ebd19e40066df7",
+  "sig": "oyy+k67kAas4X3rQEZJxp/Szl0ESNVx4CRC5KofE57aRqDlWypEI3sBZOfpMOz9Z6doyXE9SnwpsXSN9IMpEFrZ7syi1bHw42cqhQNZLCC/UuoCIQxdwAtAd1DxKdH5J4LuPWs6R6+vAIpzWiAVLsURsSh2mUYSl3eCRNvYi9FW01irapBIaAJ4ZiTP2krX1JJDOra0M4dOZMOLvZlxFwYNPwYoRrutIriYOLL5APGt1MwXEf2Q9A7D0MMQi6Df//YIZROcWXzAaITrEL9pdf+CmAq02d7Fi2xW/eYrhi/bd0ndAyF51P0/bBDqhEfhkTfjmH0fQUoZYH456HqhzIA=="
 }
